@@ -1,0 +1,8 @@
+name: Beyblade
+version: 1.0
+main: com.example.beyblade.BeybladePlugin
+api-version: 1.12
+commands:
+  beyblade:
+    description: Beyblade commands
+    usage: /beyblade [give <type>]
